@@ -2,7 +2,7 @@
 $host="localhost";
 $user="root";
 $pass="";
-$dbname="digital2";
+$dbname="digital";
 
 
 

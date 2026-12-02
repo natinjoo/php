@@ -10,6 +10,9 @@
             border: 1px solid black;
             border-collapse: collapse;
         }   
+        th, td {
+            padding: 10px 20px;
+        }
 
 </style>
 
@@ -39,7 +42,7 @@ $users = $get_users->fetchAll();
     <?php foreach($users as $user){
         echo "<tr>";
 
-            echo "<td>".$user['id']."</td>";
+            echo "<td>".$user['ID']."</td>";
             echo "<td>".$user['username']."</td>";
             echo "<td>".$user['password']."</td>";
         echo "</tr>";
