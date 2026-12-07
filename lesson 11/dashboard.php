@@ -40,13 +40,15 @@ $users = $get_users->fetchAll();
     </tr>
 
     <?php foreach($users as $user){
-        echo "<tr>";
+    echo "<tr>";
+    echo "<td>" . $user['id'] . "</td>";
+    echo "<td>" . $user['username'] . "</td>";
+    echo "<td>" . $user['password'] . "</td>";
+    echo "<td><a href='edit.php?id=" . $user['id'] . "'>Edit</a></td>";
+    echo "<td><a href='delete.php?id=" . $user['id'] . "' onclick='return confirm(\"Are you sure you want to delete this user?\")'>Delete</a></td>";
 
-            echo "<td>".$user['ID']."</td>";
-            echo "<td>".$user['username']."</td>";
-            echo "<td>".$user['password']."</td>";
-        echo "</tr>";
-    }
+    echo "</tr>";
+}   
         
     ?>
  </table>

@@ -1,13 +1,12 @@
 <?php
 
-use function PHPSTORM_META\sql_injection_subst;
 
 include_once ('connection.php');
 
-$_GET['ID'];
-$sql="SELECT * FROM users WHERE ID=:ID";
+$id = $_GET['id'];
+$sql="SELECT * FROM users WHERE id=:id";
 $sqlQuery=$conn->prepare($sql);
-$sqlQuery->bindParam(':ID',$_GET['ID']);
+$sqlQuery->bindParam(':id',$id);
 $sqlQuery->execute();
 $data=$sqlQuery->fetch();
 
@@ -27,6 +26,6 @@ die("error 404 user not found. <a href='dashboard.php'>back to dashboard</a>");
     <input type="text" name="username" value="<?=$data["username"]?>">
     <input type="password" id="password" name="password">
 
-   <input type="submit" name="submit" value="submit">
+   <button type="update" name="update" value="update">update</button>
 
 </form>
