@@ -14,9 +14,10 @@ include_once 'header.php';
 
     <label for="inputPassword">Password:</label>
     <input type="password" id="inputPassword" name="password" class="form-control mb-3" placeholder="Password">
+    <button type="submit" class="btn btn-primary btn-lg" name="submit">Sign Up</button>
+
 </form>
 
-<button type="submit" class="btn btn-primary btn-lg" name="submit">Sign Up</button>
 
 <small>already have account? <a href="login.php">Log in</a></small>
 

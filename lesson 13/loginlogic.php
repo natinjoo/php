@@ -7,8 +7,8 @@ include_once ('connection.php');
 
 
 if(isset($_POST['submit'])){
-    $username=$_POST['inputUsername'];
-    $password=$_POST['inputPassword'];
+    $username=$_POST['username'];
+    $password=$_POST['password'];
 
     if(empty($username) || empty($password)){
         echo "please fill all the fields";      
@@ -16,7 +16,7 @@ if(isset($_POST['submit'])){
 } 
 
 else{
-    $sql="select username from users where username=:username";    
+    $sql="select * from users where username=:username";    
     $sqlquery=$conn->prepare($sql);
     $sqlquery->bindParam(':username',$username);
     $sqlquery->execute();

@@ -6,8 +6,8 @@ include_once ('connection.php');
 
 
 if(isset($_POST['submit'])){
-    $username=$_POST['inputUsername'];
-    $password=$_POST['inputPassword'];
+    $username=$_POST['username'];
+    $password=$_POST['password'];
 
     if(empty($username) || empty($password)){
         echo "please fill all the fields";      
@@ -22,7 +22,7 @@ else{
 
     if($checkUsername->fetch()){
         echo "username already exists";
-        echo "<a href='signup.php'>lo(ck) in</a>";    
+        echo "<a href='login.php'>login</a>";    
     }
     else{
         $hashhedPassword=password_hash($password,PASSWORD_DEFAULT);
@@ -34,6 +34,8 @@ else{
         $sqlQuery->execute();
         echo "data save successfully";
 
+        header('location:login.php');
+        exit;
         
 
     }

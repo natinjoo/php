@@ -10,13 +10,14 @@ include_once 'header.php';
     <h1 class="h3 mb-3 fw-normal">Please sign in</h1>
 
     <label for="inputUsername">Username:</label>
-    <input type="text" id="inputUsername" name="inputUsername" class="form-control mb-3" placeholder="Username">
+    <input type="text" id="Username" name="username" class="form-control mb-3" placeholder="Username">
 
     <label for="inputPassword">Password:</label>
-    <input type="password" id="inputPassword" name="inputPassword" class="form-control mb-3" placeholder="Password">
+    <input type="password" id="Password" name="password" class="form-control mb-3" placeholder="Password">
+    <button type="submit" class="btn btn-primary btn-lg" name="submit">Sign In</button>
+
 </form>
 
-<button type="submit" class="btn btn-primary btn-lg" name="submit">Sign In</button>
 
 <small>dont have an account? <a href="signup.php">Sign up</a></small>
 
